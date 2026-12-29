@@ -5,18 +5,6 @@
  * Includer must define: SITEROOT="path to the seeds.ca2 directory with trailing backslash"
  */
 
-//die( "Sorry, Seeds of Diversity is down for maintenance for about an hour. Please come back soon!");
-
-if( !defined("SITEROOT") )  die( "You have to define SITEROOT (path from your script to seeds.ca2)" );
-
-//define("SEEDROOT", SITEROOT."../../seeds-wt/");
-
-define("is_SOD_SITE", true);    // kluge for SoD servers
-
-// path to seedsx directory
-if( !defined("SEEDSX_ROOT") )    define( "SEEDSX_ROOT", SITEROOT."../" );
-
-
 // SEEDROOT/SEEDAPP config specific to this site, independent of seedsx
 include_once( SITEROOT."site_seedapp.php" );
 define( "SITE_LOG_ROOT", SEED_LOG_DIR );    // deprecate: use SEED_LOG_DIR as defined in site_seedapp

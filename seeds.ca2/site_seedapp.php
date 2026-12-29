@@ -1,9 +1,14 @@
 <?php
 
-/* Set up SEEDAPP with no seedsx defs.
+/* Set up SEEDAPP with no seedsx defs. Use only on SOD sites
  *
  * The only input def is SITEROOT
  */
+
+define("is_SOD_SITE", true);    // set up db etc for compatibility with Peaceworks's server
+
+
+//die( "Sorry, Seeds of Diversity is down for maintenance for about an hour. Please come back soon!");
 
 if( !defined('SITEROOT') )  { die("SITEROOT has to be defined"); }
 
